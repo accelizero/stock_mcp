@@ -1,0 +1,1 @@
+claude mcp add --transport stdio stock-indicators --env "LONGPORT_APP_KEY=$LONGPORT_APP_KEY" --env "LONGPORT_APP_SECRET=$LONGPORT_APP_SECRET" --env "LONGPORT_ACCESS_TOKEN=$LONGPORT_ACCESS_TOKEN" -- python3 ./stock_indicators_mcp.py

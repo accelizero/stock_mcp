@@ -1,0 +1,20 @@
+# 股票指标 MCP 服务依赖
+
+# 数据分析
+pandas>=2.0.0
+numpy>=1.24.0
+
+# 技术指标计算
+TA-Lib>=0.4.28
+
+# LongPort API
+longport>=1.0.0
+
+# 环境变量管理
+python-dotenv>=1.0.0
+
+# MCP 协议
+mcp>=1.0.0
+
+# 其他
+python-dateutil>=2.8.2
